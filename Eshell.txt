@@ -1,0 +1,81 @@
+3> whereis(code_lock).
+<0.179.0>
+
+4> code_lock:button($1).
+continue
+
+5> code_lock:button($2).
+continue
+
+6> code_lock:button($3).
+continue
+
+7> code_lock:button($4).
+Correct code. Lock opened.
+ok
+
+8> code_lock:change_code("9999").
+Code changed.
+ok
+
+9> code_lock:button($1).
+continue
+
+10> code_lock:button($1).
+continue
+
+11> code_lock:button($1).
+continue
+
+12> code_lock:button($1).
+Wrong code.
+error
+
+13> code_lock:button($1).
+continue
+
+14> code_lock:button($1).
+continue
+
+15> code_lock:button($1).
+continue
+
+16> code_lock:button($1).
+Wrong code.
+error
+
+17> code_lock:button($1).
+continue
+
+18> code_lock:button($1).
+continue
+
+19> code_lock:button($1).
+continue
+
+20> code_lock:button($1).
+Wrong code.
+Lock suspended for 10 seconds.
+suspended
+
+21> code_lock:button($9).
+suspended
+Lock returned to locked state.
+
+22> code_lock:button($9).
+continue
+
+23> code_lock:button($9).
+continue
+
+24> code_lock:button($9).
+continue
+
+25> code_lock:button($9).
+Correct code. Lock opened.
+ok
+
+26> q().
+ok
+
+27> %                                       

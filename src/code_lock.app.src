@@ -1,0 +1,8 @@
+{application, code_lock,
+ [
+  {description, "Code lock gen_statem"},
+  {vsn, "0.1.0"},
+  {registered, [code_lock]},
+  {mod, {code_lock_app, []}},
+  {applications, [kernel, stdlib]}
+ ]}.
